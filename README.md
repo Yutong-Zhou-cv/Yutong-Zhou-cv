@@ -14,13 +14,15 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header&text=ℋ𝒾,%20ℐ'𝓂%20𝒴𝓊𝓉ℴ𝓃ℊ~🌱&fontColor=ffffff&fontSize=30&animation=fadeIn&fontAlignY=25) 
 
+<!--
+
 ### 📈 GitHub status
 
 <a href="https://github.com/Yutong-Zhou-cv">
     <img align="center" height="150px" src="https://github-readme-stats.vercel.app/api?username=Yutong-Zhou-cv&hide=contribs,issues&theme=rose&show_icons=true&rank_icon=github" />
 </a>
 
-<!--
+
 | <img align="center" height="155px" src="https://github-readme-stats.vercel.app/api?username=Yutong-Zhou-cv&theme=darcula&show_icons=true" /> | <img align="center" height="155px" src="http://github-readme-streak-stats.herokuapp.com?user=Yutong-Zhou-cv&theme=darcula&date_format=M%20j%5B%2C%20Y%5D&ring=B26E42" /> |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
 
@@ -34,6 +36,8 @@
 A small-scale face image dataset with large-scale facial attributes for text-to-face generation and manipulation.
 #### [Bento800🍱](https://github.com/Yutong-Zhou-cv/Bento800_Dataset) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/Bento800_Dataset?style=social)
 The first manually annotated synthetic bento dataset for novel aesthetic box lunch presentation design.
+#### [AgriBench🌾](https://github.com/Yutong-Zhou-cv/AgriBench) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/AgriBench?style=social)
+The first agriculture benchmark designed to evaluate MultiModal Large Language Models (MM-LLMs) for agriculture applications.
 
 ### 🍬 Awesome Repo
 #### [Text📝 to Image🖼](https://github.com/Yutong-Zhou-cv/awesome-Text-to-Image)  ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/Awesome-Text-to-Image?style=social) ![GitHub forks](https://img.shields.io/github/forks/Yutong-Zhou-cv/Awesome-Text-to-Image?style=social) 
