@@ -31,13 +31,15 @@
 </a>
 -->
 
-### 🍉 Datasets
-#### [FFHQ-Text👨🏻🧒👧🏼🧓](https://github.com/Yutong-Zhou-cv/FFHQ-Text_Dataset) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/FFHQ-Text_Dataset?style=social)
-A small-scale face image dataset with large-scale facial attributes for text-to-face generation and manipulation.
-#### [Bento800🍱](https://github.com/Yutong-Zhou-cv/Bento800_Dataset) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/Bento800_Dataset?style=social)
-The first manually annotated synthetic bento dataset for novel aesthetic box lunch presentation design.
-#### [AgriBench🌾](https://github.com/Yutong-Zhou-cv/AgriBench) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/AgriBench?style=social)
+### 🍉 Projects
+#### (2025) [BioX✨](https://github.com/Yutong-Zhou-cv/BioX) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/BioX?style=social)
+An end-to-end ecological AI pipeline that transforms species images into causal habitat insights.
+#### (2024) [AgriBench🌾](https://github.com/Yutong-Zhou-cv/AgriBench) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/AgriBench?style=social)
 The first agriculture benchmark designed to evaluate MultiModal Large Language Models (MM-LLMs) for agriculture applications.
+#### (2022) [Bento800🍱](https://github.com/Yutong-Zhou-cv/Bento800_Dataset) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/Bento800_Dataset?style=social)
+The first manually annotated synthetic bento dataset for novel aesthetic box lunch presentation design.
+#### (2021) [FFHQ-Text👨🏻🧒👧🏼🧓](https://github.com/Yutong-Zhou-cv/FFHQ-Text_Dataset) ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/FFHQ-Text_Dataset?style=social)
+A small-scale face image dataset with large-scale facial attributes for text-to-face generation and manipulation.
 
 ### 🍬 Awesome Repo
 #### [Text📝 to Image🖼](https://github.com/Yutong-Zhou-cv/awesome-Text-to-Image)  ![GitHub Repo stars](https://img.shields.io/github/stars/Yutong-Zhou-cv/Awesome-Text-to-Image?style=social) ![GitHub forks](https://img.shields.io/github/forks/Yutong-Zhou-cv/Awesome-Text-to-Image?style=social) 
